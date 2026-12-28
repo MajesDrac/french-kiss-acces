@@ -1,30 +1,25 @@
 {
   "hosts": [
     "Drocksy",
-    "·Mgé·",
-    "Pinkfox22",
-    "Boum663",
-    "Le Ronan",
-    "Béllénax",
-    "Ristos3",
-    "mysterio00"
+    
   ],
   "groupes": {
     "grp_00000000-0000-0000-0000-000000000001": {
-      "nom": "Groupe exemple A",
+      "nom": "French Kiss",
       "theme": 1,
-      "responsables": ["Exemple Responsable A"],
-      "admins": ["Exemple Admin A numero 1"],
-      "moderateurs": ["Exemple Moderateur A numero 1", "Exemple Moderateur A numero 2"],
-      "danseurs": ["Exemple Danseur A numero 1", "Exemple Danseur A numero 2"]
+      "responsables": ["Drocksy","Boum663"],
+      "admins": ["Drocksy"],
+      "moderateurs": ["Boum663","·Mgé·","Pinkfox22","Le Ronan","Béllénax","~Razzy~","Ristos3","mysterio00"],
+      "danseurs": ["Boum663","Le Ronan","Béllénax","『Jester』"]
     },
-    "grp_00000000-0000-0000-0000-000000000002": {
-      "nom": "Groupe exemple B",
-      "theme": 2,
-      "responsables": ["Exemple Responsable B"],
-      "admins": [],
-      "moderateurs": ["Exemple Moderateur B numero 1"],
-      "danseurs": []
+    "groupes": {
+    "grp_00000000-0000-0000-0000-000000000001": {
+      "nom": "French Kiss Prive",
+      "theme": 1,
+      "responsables": ["Drocksy"],
+      "admins": ["Drocksy"],
+      "moderateurs": ["Boum663","·Mgé·","Pinkfox22","Le Ronan","Béllénax","~Razzy~","Ristos3","mysterio00"],
+      "danseurs": ["Boum663","Le Ronan","Béllénax","『Jester』"]
     }
   }
 }
