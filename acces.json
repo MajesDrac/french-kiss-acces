@@ -1,8 +1,5 @@
 {
-  "hosts": [
-    "Drocksy",
-    
-  ],
+  "hosts": ["Drocksy"],
   "groupes": {
     "grp_00000000-0000-0000-0000-000000000001": {
       "nom": "French Kiss",
