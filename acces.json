@@ -1,22 +1,21 @@
 {
-  "hosts": ["Drocksy"],
+  "hosts": ["·Mgé·"],
   "groupes": {
     "grp_00000000-0000-0000-0000-000000000001": {
       "nom": "French Kiss",
       "theme": 1,
-      "responsables": ["Drocksy","Boum663"],
+      "responsables": ["Drocksy", "Boum663"],
       "admins": ["Drocksy"],
-      "moderateurs": ["Boum663","·Mgé·","Pinkfox22","Le Ronan","Béllénax","~Razzy~","Ristos3","mysterio00"],
-      "danseurs": ["Boum663","Le Ronan","Béllénax","『Jester』"]
+      "moderateurs": ["Boum663", "·Mgé·", "Pinkfox22", "Le Ronan", "Béllénax", "~Razzy~", "Ristos3", "mysterio00"],
+      "danseurs": ["Boum663", "Le Ronan", "Béllénax", "『Jester』"]
     },
-    "groupes": {
-    "grp_00000000-0000-0000-0000-000000000001": {
-      "nom": "French Kiss Prive",
+    "grp_00000000-0000-0000-0000-000000000002": {
+      "nom": "French Kiss Privé",
       "theme": 1,
       "responsables": ["Drocksy"],
       "admins": ["Drocksy"],
-      "moderateurs": ["Boum663","·Mgé·","Pinkfox22","Le Ronan","Béllénax","~Razzy~","Ristos3","mysterio00"],
-      "danseurs": ["Boum663","Le Ronan","Béllénax","『Jester』"]
+      "moderateurs": ["Boum663", "·Mgé·", "Pinkfox22", "Le Ronan", "Béllénax", "~Razzy~", "Ristos3", "mysterio00"],
+      "danseurs": ["Boum663", "Le Ronan", "Béllénax", "『Jester』"]
     }
   }
 }
