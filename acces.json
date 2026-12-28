@@ -1,7 +1,7 @@
 {
   "hosts": ["·Mgé·"],
   "groupes": {
-    "grp_00000000-0000-0000-0000-000000000001": {
+    "grp_a59a9131-c1ed-4b2e-91d9-ed895d8ed651": {
       "nom": "French Kiss",
       "theme": 1,
       "responsables": ["Drocksy", "Boum663"],
@@ -10,7 +10,7 @@
       "danseurs": ["Boum663", "Le Ronan", "Béllénax", "『Jester』"],
       "barmans": ["Le Ronan", "Béllénax"]
     },
-    "grp_00000000-0000-0000-0000-000000000002": {
+    "grp_953746c2-bb0c-47be-ad6d-642def2cbeef": {
       "nom": "French Kiss Privé",
       "theme": 1,
       "responsables": ["Drocksy"],
