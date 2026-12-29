@@ -4,6 +4,9 @@
     "grp_a59a9131-c1ed-4b2e-91d9-ed895d8ed651": {
       "nom": "French Kiss",
       "theme": 1,
+      "couleur": "#FF3D8B",
+      "couleur2": "#7A0B30",
+      "affiches": 4,
       "responsables": ["Drocksy", "Boum663"],
       "admins": ["Drocksy"],
       "moderateurs": ["Boum663", "·Mgé·", "Pinkfox22", "Le Ronan", "Béllénax", "~Razzy~", "Ristos3", "mysterio00"],
@@ -13,6 +16,9 @@
     "grp_953746c2-bb0c-47be-ad6d-642def2cbeef": {
       "nom": "French Kiss Privé",
       "theme": 1,
+      "couleur": "#FF3D8B",
+      "couleur2": "#7A0B30",
+      "affiches": 4,
       "responsables": ["Drocksy"],
       "admins": ["Drocksy"],
       "moderateurs": ["Boum663", "·Mgé·", "Pinkfox22", "Le Ronan", "Béllénax", "~Razzy~", "Ristos3", "mysterio00"],
